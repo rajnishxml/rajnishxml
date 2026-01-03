@@ -2,7 +2,6 @@
 
 <h3 align="center">
 🛠️ Metallurgical & Materials Engineer | AI & Computer Vision Enthusiast<br>
-M.Tech (MEMS), IIT Bombay<br>
 Bridging Additive Manufacturing (LPBF) with Data Science for advanced materials characterization
 </h3>
 
@@ -15,8 +14,7 @@ Bridging Additive Manufacturing (LPBF) with Data Science for advanced materials 
 ### 🔭 Currently Working On
 - <b>AI-Powered Metallurgical Analytics Suite</b>  
   <a href="https://github.com/rajnishxml/H13-Steel-Micro-AI">GitHub Project</a>  
-  Automating defect quantification and microstructure segmentation of LPBF-printed H13 tool steel.  
-  <i>M.Tech Thesis:</i> Microstructural characterization and simulation using <b>Simufact Additive</b> & <b>Thermo-Calc</b>.
+  Automating defect quantification and microstructure segmentation of LPBF-printed H13 Hot Work tool steel. 
 
 
 
